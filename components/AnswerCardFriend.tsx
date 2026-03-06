@@ -17,7 +17,7 @@ const AnswerCardFriend: React.FC<AnswerCardFriendProps> = ({ question, answerTex
   return (
     <div
       onClick={() => onClick(question)}
-      className={`w-full max-w-[720px] mx-auto mb-4 px-6 py-5 rounded-[18px] border shadow-sm transition-all active:scale-[0.99] cursor-pointer ${bg}`}
+      className={`w-full max-w-[360px] mx-auto mb-4 px-6 py-5 rounded-[18px] border shadow-sm transition-all active:scale-[0.99] cursor-pointer ${bg}`}
     >
       {/* 顶部：头像 + 用户名 */}
       <div className="flex items-center space-x-3 mb-4">
