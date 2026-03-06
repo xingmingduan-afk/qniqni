@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Q你来答气泡主界面（底部导航栏版）",
+  "description": "An immersive, low-density social interface where questions float like breathing bubbles in a spatial field, designed for high engagement and creative expression.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
